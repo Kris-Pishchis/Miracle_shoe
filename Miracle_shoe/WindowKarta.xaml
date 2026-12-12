@@ -1,0 +1,64 @@
+﻿<Window x:Class="Miracle_shoe.WindowKarta"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Miracle_shoe"
+        mc:Ignorable="d"
+        Title="Карточка товара" Height="450" Width="800"
+        Icon="/Images/Чудо Обувь.png">
+
+    <Window.Resources>
+        <local:ConverterImgBoots x:Key="ImgBoots"/>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="20*"/>
+            <RowDefinition Height="70*"/>
+            <RowDefinition Height="10*" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" x:Name="NameProd" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center" />
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0" Orientation="Vertical">
+                <Border Width="160" Height="160" Margin="3" BorderThickness="1.5" BorderBrush="Black">
+                    <Image x:Name="ImageProd" Stretch="Uniform"/>
+                </Border>
+                <Label Content="Доступные размеры: " />
+                <StackPanel x:Name="RadioContainer" Orientation="Horizontal" Margin="10"/>
+
+                <Label Content="Выбирите кол-во пар:"/>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" >
+                    <Button Content="-" HorizontalAlignment="Center" Width="30" Height="30" FontSize="18" Margin="0,0,10,0" Click="Button_Click_1" />
+                    <TextBox x:Name="CountProdUser" Text="0" Width="100" Height="20" HorizontalAlignment="Center" VerticalAlignment="Center" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" />
+                    <Button Content="+" HorizontalAlignment="Center" Width="30" Height="30" FontSize="18" Margin="10,0,0,0" Click="Button_Click_2" />
+                </StackPanel>
+            </StackPanel>
+            <StackPanel Grid.Column="1">
+                <TextBlock x:Name="ProdacProd"/>
+                <TextBlock x:Name="CategoryProd"/>
+                <TextBlock  x:Name="PriceProd" />
+                <TextBlock  x:Name="SostavProd" TextWrapping="Wrap" Width="400" HorizontalAlignment="Left"/>
+                <TextBlock  x:Name="DiscrProd" TextWrapping="Wrap" Width="400" HorizontalAlignment="Left" />
+                <TextBlock  x:Name="AllSizeProd" TextWrapping="Wrap" Width="400" HorizontalAlignment="Left"/>
+            </StackPanel>
+            
+            
+            
+            
+        </Grid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Добавить в корзину" Margin="0,0,30,0" Width="200" VerticalAlignment="Center" Click="Button_Click_3" />
+            <Button Content="Назад" Margin="0,0,30,0"  Width="100" VerticalAlignment="Center" Click="Button_Click"/>
+        </StackPanel>
+        
+    </Grid>
+</Window>

@@ -1,0 +1,20 @@
+﻿<Window x:Class="Miracle_shoe.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Miracle_shoe"
+        mc:Ignorable="d"
+        Title="Авторизация" Height="450" Width="800"
+        Icon="/Images/Чудо Обувь.png">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Width="350">
+            <Label Content="Вход в систему" Margin="0,0,0,20" HorizontalAlignment="Center" FontWeight="Bold" FontSize="20" />
+            <Label Content="Логин"/>
+            <TextBox x:Name="loginUser" Margin="0,0,0,10" />
+            <Button Content="Вход" Click="Button_Click" />
+            <Button Content="Войти как гость" Margin="0,10,0,0" Click="Button_Click_1"  />
+        </StackPanel>
+    </Grid>
+</Window>
+ 
